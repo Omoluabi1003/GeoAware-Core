@@ -61,4 +61,5 @@ GeoAware-Core protects the identity of the ecosystem. It does not prescribe impl
 5. Minor clarifications may be made without changing the major version when they do not alter authority, product identity, or operating doctrine.
 
 ## Version History
+- **v1.1** (proposed in this PR) — Adds the ORION true cost routing standard and the spatial truth standard to GeoAware-Core. No article text changes and no authority changes.
 - **v1.0** — Formalizes GeoAware-Core as the canonical institutional memory and governance system for the GeoAware ecosystem.
