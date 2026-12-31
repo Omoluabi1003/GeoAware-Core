@@ -4,6 +4,8 @@ GeoAware-Core is the canonical source of truth for the GeoAware ecosystem.
 
 It defines the constitution, operating doctrine, AI engineering model, product philosophy, review standards, and product inheritance rules that every GeoAware product must follow.
 
+GeoAware-Core is what is true and where: governance, decision memory, product inheritance, and spatial truth for the GeoAware ecosystem. Its companion, GeoAware OS, is how it feels: the design language and product philosophy every GeoAware product inherits. GeoAware OS lives at https://github.com/Omoluabi1003/GeoAware-OS
+
 ## Operating doctrine
 
 Think in **YCOMBINATOR Mode**. Execute in **GeoAware 80/20 Mode**.
@@ -34,7 +36,9 @@ Use this repo to answer:
   See the optional [review-profile workflow](review/AGENT_REVIEW.md) for evidence-based product and security reviews.
 - `products/` — product-specific identity and inheritance files.
 - `principles/` — ecosystem non-negotiables.
-- `standards/` — accessibility, performance, security, and architecture standards.
+- `standards/` — accessibility, performance, security, architecture, spatial truth, and routing standards.
+- `docs/` — ecosystem mapping documents, including the ORION mapping.
+- `decision-records/` — architectural decision records that preserve why ecosystem choices were made.
 - `templates/` — durable PR and review templates.
 
 ## Registered integrations
